@@ -1,0 +1,55 @@
+{
+  "brand": "MailoGames",
+  "tagline": "Playful, sharp gaming \u2014 straight to your feed",
+  "brief": "A memorable, high-energy YouTube gaming channel identity built to pop as a tiny circular avatar, channel banner, monochrome video watermark, thumbnail badge, and merch patch \u2014 steering clear of cluttered esports mascots and generic red/purple gaming clones.",
+  "adjectives": [
+    "playful",
+    "sharp",
+    "energetic",
+    "memorable",
+    "approachable"
+  ],
+  "criteria": "Instant character recognition at 16\u201336 px in circular YouTube avatars, strong one-colour/reversed watermark performance, custom outlined wordmark (zero live fonts), and an ownable non-clich\u00e9 colour palette (\u2265 3:1 contrast on light and dark UI).",
+  "mockups": [
+    "social",
+    "app-icon",
+    "tshirt",
+    "sticker",
+    "website",
+    "favicon-tab"
+  ],
+  "nav": [
+    "Videos",
+    "Shorts",
+    "Discord",
+    "Merch"
+  ],
+  "brand_color": "#F04E23",
+  "greyscale": false,
+  "final": true,
+  "designer": "MailoGames Identity Kit",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "Mailo Wink",
+      "symbol": "../masters/mailogames-symbol-color.svg",
+      "symbol_on_tile": "../masters/mailogames-symbol-reversed-thinned.svg",
+      "tile_color": "#F04E23",
+      "lockup": "../masters/mailogames-horizontal-color.svg",
+      "lockup_on_dark": "../masters/mailogames-horizontal-dark.svg",
+      "idea": "A smooth-contoured mascot head whose ears trace an M across the brow, winking with a rounded chevron (<) eye.",
+      "rationale": [
+        "Single continuous outer contour + two generous cutouts stay crisp at 16 px favicons and 24 px YouTube comment avatars",
+        "Pointed ears subtly encode the initial M while the winking chevron brings warmth, humour, and arcade energy (and reads like a winking controller flipped 180\u00b0)",
+        "Mailo Flame (#F04E23) + Carbon Ink (#14151B) stands out cleanly against YouTube red (#FF0000), Twitch purple, and Discord blurple \u2014 passing 3.6:1 on white and 5.3:1 on YouTube dark mode",
+        "Paired with a bespoke rounded-geometric MailoGames wordmark constructed purely as vector paths (bold Mailo + medium Games)"
+      ]
+    }
+  ],
+  "recommendation": "Approved direction \u2014 Mailo Wink full production logo kit delivered with standard, small-size (16\u201332 px), and irradiation-thinned reversed masters.",
+  "next_steps": [
+    "Upload youtube/youtube-avatar-tangerine-800.png (or dark alt), banner, and watermark in YouTube Studio",
+    "Drop web-icons/ into your website public root and paste head-snippet.html",
+    "Run a trademark / reverse-image check before registering or printing merch"
+  ]
+}
